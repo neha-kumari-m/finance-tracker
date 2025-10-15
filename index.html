@@ -9,52 +9,72 @@
       src="https://kit.fontawesome.com/2fe4ddcf95.js"
       crossorigin="anonymous"
     ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
   </head>
   <body>
     <div class="container">
-      <h1>Finance Tracker</h1>
-      <div id="transaction-form">
-        <form>
-          <input
-            type="text"
-            id="description"
-            placeholder="Description (e.g., Salary, Groceries)"
-          />
-          <input
-            type="number"
-            id="amount"
-            placeholder="Amount (use + for income, - for expense)"
-          />
-          <button id="submit">
-            <i class="fa-solid fa-circle-plus"></i> Add Transaction
-          </button>
-        </form>
-      </div>
-      <div id="cards">
-        <div class="card">
-          <i class="fa-solid fa-indian-rupee-sign"></i>
-          <p>Balance</p>
-          <p id="balance" class="green"></p>
+      <div id="chartsArea">
+        <div class="title1">
+          <h1>Visualization Charts</h1>
         </div>
-        <div class="card">
-          <i class="fa-solid fa-arrow-trend-up" style="color: #008000"></i>
-          <p>Income</p>
-          <p id="income" class="green"></p>
-        </div>
-        <div class="card">
-          <i class="fa-solid fa-arrow-trend-down" style="color: #ff0000"></i>
-          <p>Expense</p>
-          <p id="expense" class="red"></p>
+        <div id="charts">
+          <canvas
+            id="myChart1"
+            style="width: 100%; max-width: 700px; height: 300px"
+          ></canvas>
+          <canvas
+            id="myChart2"
+            style="width: 100%; max-width: 700px; height: 300px"
+          ></canvas>
         </div>
       </div>
+      <div id="content">
+        <div class="title2">
+          <h1>Finance Tracker</h1>
+        </div>
+        <div id="transaction-form">
+          <form>
+            <input
+              type="text"
+              id="description"
+              placeholder="Description (e.g., Salary, Groceries)"
+            />
+            <input
+              type="number"
+              id="amount"
+              placeholder="Amount (use + for income, - for expense)"
+            />
+            <button id="submit">
+              <i class="fa-solid fa-circle-plus"></i> Add Transaction
+            </button>
+          </form>
+        </div>
+        <div id="cards">
+          <div class="card">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+            <p>Balance</p>
+            <p id="balance" class="green"></p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-arrow-trend-up" style="color: #008000"></i>
+            <p>Income</p>
+            <p id="income" class="green"></p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-arrow-trend-down" style="color: #ff0000"></i>
+            <p>Expense</p>
+            <p id="expense" class="red"></p>
+          </div>
+        </div>
 
-      <div id="transaction-list">
-        <h3>Recent Transactions</h3>
-        <ul id="lists"></ul>
-        <div class="placeholder">
-          <i class="fa-solid fa-sack-dollar" style="color: #c3b628"></i>
-          <h4>No transactions yet.</h4>
-          <p>Add your first transaction above.</p>
+        <div id="transaction-list">
+          <h3>Recent Transactions</h3>
+          <ul id="lists"></ul>
+          <div class="placeholder">
+            <i class="fa-solid fa-sack-dollar" style="color: #c3b628"></i>
+            <h4>No transactions yet.</h4>
+            <p>Add your first transaction above.</p>
+          </div>
         </div>
       </div>
     </div>
